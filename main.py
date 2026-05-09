@@ -49,7 +49,7 @@ log.info(f"Ready. {faiss_index.ntotal} assessments indexed.")
 
 # ── HuggingFace client ─────────────────────────────────────────────────────────
 hf_client = InferenceClient(
-    provider="auto",   # picks fastest free provider automatically
+    provider="hf-inference",   # picks fastest free provider automatically
     api_key=HF_TOKEN,
 )
 
