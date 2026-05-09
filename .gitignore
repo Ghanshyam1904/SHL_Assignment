@@ -1,0 +1,6 @@
+.env
+env/
+catalog.faiss
+catalog_meta.pkl
+__pycache__/
+*.pyc

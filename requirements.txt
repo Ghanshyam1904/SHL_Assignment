@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+anthropic
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0
+numpy==1.26.4
+httpx
+beautifulsoup4==4.12.3
+pydantic==2.8.2
